@@ -1860,5 +1860,54 @@
         "publishedAt": "2026-11-17T21:23:11Z"
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "npm": {
+      "downloads24h": 11,
+      "downloads7d": 90,
+      "version": "0.1.5",
+      "publishedAt": "2026-11-17T21:26:47.875Z"
+    },
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "contributors": 2,
+      "contributorsMayBeTruncated": false,
+      "recentCommits": [
+        {
+          "sha": "75c7cf1347f534d12069259776d65fac12ad8950",
+          "date": "2026-11-30T20:17:08Z",
+          "message": "chore(metrics): record daily adoption snapshot"
+        },
+        {
+          "sha": "4d24ba7148745c4eaa5a490d59e77355c684b9ef",
+          "date": "2026-11-23T19:16:20Z",
+          "message": "chore(metrics): record daily adoption snapshot"
+        },
+        {
+          "sha": "c15c0054fbf414baf54d0e7ecc1b93c27102d1a2",
+          "date": "2026-11-17T23:33:46Z",
+          "message": "docs: strengthen discovery SEO (package metadata, README intro, registry description)"
+        },
+        {
+          "sha": "f0d761cb8a16ccc70f522484c44432ec256300c3",
+          "date": "2026-11-17T21:33:55Z",
+          "message": "Merge pull request #6 from petrovicistefan/docs/pypi-published"
+        },
+        {
+          "sha": "01935a31215e4d0e58741d2356e67cb7a9639893",
+          "date": "2026-11-17T21:33:16Z",
+          "message": "docs: PyPI package is published; document uvx install"
+        }
+      ],
+      "latestRelease": {
+        "tag": "v0.1.5",
+        "publishedAt": "2026-11-17T21:23:11Z"
+      }
+    }
   }
 ]
